@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Badminton Analyzer · 羽毛球动作分析器</title>
+<meta name="description" content="Badminton Analyzer 在手机本地运行：AI 自动识别 7 类挥拍动作，P1/P2 分边，生成带姿态骨架、球轨迹与动作标注的分析视频。">
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:#f4f7f5; color:#1c2420; font:16px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC","Segoe UI",sans-serif; }
+  .wrap { max-width:860px; margin:0 auto; padding:56px 20px 72px; }
+  .hero { display:flex; gap:18px; align-items:center; margin-bottom:24px; }
+  .icon { width:72px; height:72px; border-radius:20px; background:linear-gradient(150deg,#2f9e6e,#166a48); display:grid; place-items:center; font-size:34px; flex:none; }
+  h1 { font-size:28px; margin:0 0 4px; }
+  .sub { color:#5c6b63; font-size:15px; }
+  .tags { display:flex; gap:10px; flex-wrap:wrap; margin:16px 0; }
+  .tag { background:#fff; border:1px solid #dbe6e0; border-radius:999px; padding:6px 14px; font-size:13px; color:#46544c; }
+  .tag.cat { color:#166a48; border-color:#bfe3d2; background:#e9f5ef; }
+  .card { background:#fff; border:1px solid #dbe6e0; border-radius:16px; padding:22px 24px; margin-top:22px; }
+  .card p { margin:0; color:#2c3731; }
+  ul { margin:10px 0 0; padding-left:22px; }
+  li { margin:6px 0; color:#3a4740; }
+  .gallery { display:grid; grid-template-columns:repeat(auto-fill,minmax(200px,1fr)); gap:16px; margin-top:16px; }
+  .gallery img { width:100%; border-radius:12px; border:1px solid #dbe6e0; }
+  .actions { display:flex; gap:12px; flex-wrap:wrap; margin-top:24px; }
+  .btn { display:inline-block; text-decoration:none; font-weight:600; border-radius:12px; padding:12px 22px; }
+  .btn-pri { background:#166a48; color:#fff; }
+  .btn-sec { background:#fff; color:#166a48; border:1px solid #bfe3d2; }
+  footer { margin-top:40px; color:#7c8a82; font-size:13px; }
+  footer a { color:#166a48; text-decoration:none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hero">
+    <div class="icon">🏸</div>
+    <div>
+      <h1>Badminton Analyzer · 羽毛球动作分析器</h1>
+      <div class="sub">AI 挥拍动作识别 · 端侧运行 / on-device shot detection</div>
+      <div class="tags">
+        <span class="tag cat">体育 · 视频动作分析</span>
+        <span class="tag">固定机位视频</span>
+        <span class="tag">本地推理 · 不上传视频</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <p>选择一段固定机位的比赛或训练视频，App 在手机本地完成分析：AI 自动识别 7 类挥拍动作——杀球、高远球、吊球、平抽、挑球、网前球、发球；以球网为界区分近端（P1）与远端（P2）两名球员，生成带姿态骨架、羽毛球轨迹和动作标注的分析视频。</p>
+    <ul>
+      <li>7 类动作自动识别，逐拍给出时间、类型与置信度；</li>
+      <li>P1 / P2 自动分边，按球网位置判断击球方；</li>
+      <li>逐帧姿态骨架 + 羽毛球轨迹标注；</li>
+      <li>分析视频可保存到相册或直接分享。</li>
+    </ul>
+  </div>
+
+  <div class="actions">
+    <a class="btn btn-pri" href="https://apps.apple.com/cn/app/badmintonanalyzer/id6824501137" target="_blank" rel="noopener">在 App Store 下载</a>
+    <a class="btn btn-sec" href="privacy.html">隐私政策 / Privacy</a>
+    <a class="btn btn-sec" href="support.html">技术支持 / Support</a>
+  </div>
+
+  <footer>© 2026 Xingran Xu · Badminton Analyzer · Contact: <a href="mailto:thoexxr@hotmail.com">thoexxr@hotmail.com</a></footer>
+</div>
+</body>
+</html>
